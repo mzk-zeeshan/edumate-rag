@@ -1,4 +1,4 @@
-EduMate - AI-Powered Personal Learning Assistant:
+# EduMate - AI-Powered Personal Learning Assistant:
 
 EduMate is a Streamlit-based web application designed to assist students in understanding educational content by allowing them to upload study materials (PDFs), ask questions and receive detailed explanations from an AI-powered tutor, EduBot. Built with Google Generative AI, LangChain, and FAISS, EduMate offers a robust platform for managing study materials and engaging in interactive learning sessions.
 
